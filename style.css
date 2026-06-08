@@ -1,0 +1,87 @@
+@charset 'UTF-8';
+
+body {
+    font-family: "Noto Serif JP", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+}
+
+img{
+    max-width: 100%;
+}
+ul,li{
+    margin: 0%;
+    padding: 20px;
+    list-style: none;
+}
+main a{
+    text-decoration: none;
+
+}
+main{
+    display: block;
+}
+.ur{
+    font-size: 1.2rem;
+    color: #e2a2a2;
+}
+.cemptD h3{
+    font-size: 1.2rem;
+    color: #dd3636;
+    padding: 0 20px;
+}
+.text{
+    padding: 0 20px;
+}
+.lead{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 18px;
+    letter-spacing: 0.5em;
+    line-height: 2;
+}
+main h3{
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    color:rgb(233,173,8)
+}
+main h4{
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    color:rgb(9, 21, 91)
+}
+.menuDetail{
+    margin-bottom: 50px;
+}
+.photoGarelly{
+    display: grid;
+    grid-template-rows: 40vw 30vw 40vw 40vw;
+    grid-template-columns: 50% 50%;
+}
+.item01{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+.item02{
+    grid-row: 2/4;
+    grid-column: 1/2;
+}
+
+.main-nav {
+    text-align: center;
+    padding: 10px;
+    background-color: #f8f9fa;
+}
+.main-nav a {
+    margin: 0 10px;
+    color: #333;
+    text-decoration: none;
+}
